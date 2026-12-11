@@ -1,0 +1,48 @@
+# Unity (o projeto está em Evora2050/)
+/Evora2050/[Ll]ibrary/
+/Evora2050/[Tt]emp/
+/Evora2050/[Oo]bj/
+/Evora2050/[Bb]uild/
+/Evora2050/[Bb]uilds/
+/Evora2050/[Ll]ogs/
+/Evora2050/[Uu]ser[Ss]ettings/
+/Evora2050/[Mm]emoryCaptures/
+/Evora2050/[Rr]ecordings/
+/Evora2050/Assets/Plugins/Editor/JetBrains*
+/Evora2050/.vs/
+/Evora2050/.vscode/
+/Evora2050/Assets/[Ss]treamingAssets/aa.meta
+/Evora2050/Assets/[Ss]treamingAssets/aa/*
+
+# Ficheiros gerados pelo IDE / Unity
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+
+# Builds finais (entregam-se em .zip, fora do git)
+/Builds/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini

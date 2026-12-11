@@ -1,0 +1,18 @@
+* text=auto
+
+# Binários: sem diff nem merge
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.psd binary
+*.gif binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.ttf binary
+*.otf binary
+*.fbx binary
+*.blend binary
+*.exe binary
+*.dll binary
+*.zip binary
